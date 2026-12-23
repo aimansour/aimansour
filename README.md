@@ -17,7 +17,7 @@ I'm Abdullah Mansour, an applied AI engineer and technical content creator worki
 
 I keep coming back to that question. I run experiments to find answers and share what I discover along the way.
 
-[OpenCode](#opencode) · [Speech recognition](#speech) · [LocalAI](#localai) · [More fixes](#more) · [Compute](#compute) · [Behind the camera](#video) · [Contact](#contact)
+[OpenCode](#user-content-opencode--a-promise-between-two-blind-developers) · [Speech recognition](#user-content-eight-days-two-speech-recognition-engines-four-merged-pull-requests) · [LocalAI](#user-content-localai--when-the-code-outgrew-the-documentation) · [More fixes](#user-content-more-fixes-across-six-open-source-projects) · [Compute](#user-content-what-would-i-do-with-more-computing-power) · [Behind the camera](#user-content-behind-the-camera) · [Contact](#user-content-what-have-you-put-off-building-until-the-next-generation-of-ai-arrives)
 
 ## <a name="opencode"></a>OpenCode — A Promise Between Two Blind Developers
 
