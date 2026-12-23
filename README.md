@@ -11,7 +11,8 @@ How many bytes differed between the two outputs? **Zero.**
 
 In another project, I built a shared AI environment for a team of four, bringing daily operating costs down from **[$100 to under $8](https://portfolio.aimansour.com/work/ai-operations/)**. Along the way, I found myself contributing to the very software it ran on.
 
-I'm Abdullah Mansour, an applied AI engineer and technical content creator working in Arabic.
+I'm Abdullah Mansour, an applied AI engineer and technical content creator working in Arabic.<br>
+[contact@aimansour.com](mailto:contact@aimansour.com)
 
 **How much of what we're waiting for from the next generation of AI can we already achieve with the tools we have today?**
 
@@ -152,4 +153,4 @@ And that’s just part of what I’ve built to create my content.
 
 **Let’s try building it today.**
 
-[Email](mailto:contact@aimansour.com) · [LinkedIn](https://www.linkedin.com/in/aimansour/) · [YouTube](https://www.youtube.com/@theaimansour) · [My website](https://aimansour.com/)
+[contact@aimansour.com](mailto:contact@aimansour.com) · [LinkedIn](https://www.linkedin.com/in/aimansour/) · [YouTube](https://www.youtube.com/@theaimansour) · [My website](https://aimansour.com/)
